@@ -11,7 +11,9 @@ const app = express();
 connectDB();
 
 // Enable CORS for cross-origin requests (e.g. from Vite dev server)
-app.use(cors());
+app.use(cors({
+    origin: "https://my-url-shortener-app.vercel.app" // No slash at the end!
+}));
 
 // Express JSON parsing middleware
 app.use(express.json());
