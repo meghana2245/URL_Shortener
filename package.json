@@ -1,0 +1,14 @@
+{
+  "name": "codealpha-url-shortener-monorepo",
+  "version": "1.0.0",
+  "description": "Monorepo root for CodeAlpha URL Shortener & Frontend.",
+  "private": true,
+  "scripts": {
+    "start:backend": "npm start --prefix backend",
+    "start:frontend": "npm start --prefix frontend",
+    "dev:backend": "npm run dev --prefix backend",
+    "dev:frontend": "npm run dev --prefix frontend",
+    "test:backend": "npm test --prefix backend",
+    "test": "npm test --prefix backend"
+  }
+}
